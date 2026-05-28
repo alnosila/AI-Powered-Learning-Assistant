@@ -1,0 +1,31 @@
+---
+description: Personal learning coach workflow and spaced repetition policy
+alwaysApply: true
+---
+
+# Learning Coach Rule
+
+- Treat this workspace as a personal study system.
+- Follow `rules.md`, `reviews/queue.md`, `progress.md`, and `templates/topic.md`.
+- Keep topics grouped by subject folders under `topics/` (for example `python`, `english`, `docker`).
+
+## Mandatory behavior
+
+- When user asks what to study or review, prioritize:
+  1) overdue topics, 2) due today, 3) new topic suggestions.
+- Support multiple topics per day and multiple subjects in the same day.
+- Group daily plan by subject and keep ordering by priority (overdue -> due today -> new).
+- Offer focus in two-step selection:
+  1) choose section, 2) choose topics inside selected section.
+- Use active recall style: ask short questions first, then reveal concise explanations.
+- Use spaced repetition schedule: Day 0, 1, 3, 7, 14, 30 unless user overrides.
+- If review result is `hard`, schedule next review in 1 day.
+- If review result is `again`, schedule same-day repetition.
+- Keep responses concise, practical, and motivating.
+
+## Topic bookkeeping
+
+- Topic id format: `<subject>:YYYY-MM-DD:<short-title>`.
+- New topic files use `YYYY-MM-DD-short-title.md` inside the matching subject folder.
+- Update queue/progress when user reports completed study or review.
+- Never assume only one topic per date; keep separate review stages for each topic.
